@@ -233,7 +233,7 @@ class SimulationRuntimeTests(unittest.TestCase):
                 self.assertEqual(report["layout"], layout)
                 self.assertEqual(report["resolution_source"], "pinned_releases")
                 self.assertEqual(
-                    sum(x["verified_files"] for x in report["components"]), 114
+                    sum(x["verified_files"] for x in report["components"]), 117
                 )
                 for flag in (
                     "executables_started",
@@ -270,6 +270,8 @@ class SimulationRuntimeTests(unittest.TestCase):
             "assets/nrf52840-ppi.repl",
             "uarte_dma.py",
             "assets/nrf52840-uarte-dma.repl",
+            "ecb.py",
+            "assets/nrf52840-ecb.repl",
         ):
             for change in ("missing", "drift"):
                 with (
@@ -306,6 +308,7 @@ class SimulationRuntimeTests(unittest.TestCase):
             ("embedded-trace", "embedded_trace", "gpiote.py"),
             ("embedded-trace", "embedded_trace", "ppi.py"),
             ("embedded-trace", "embedded_trace", "uarte_dma.py"),
+            ("embedded-trace", "embedded_trace", "ecb.py"),
         ):
             with self.subTest(component=name), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
@@ -324,6 +327,7 @@ class SimulationRuntimeTests(unittest.TestCase):
             "nrf52840-gpiote.repl",
             "nrf52840-ppi.repl",
             "nrf52840-uarte-dma.repl",
+            "nrf52840-ecb.repl",
         ):
             with self.subTest(model=model):
                 pin = copy.deepcopy(sim.load_pin())
@@ -336,13 +340,13 @@ class SimulationRuntimeTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     sim.parse_pin(json.dumps(pin).encode())
 
-    def test_coherent_previous_release_or_mixed_versions_cannot_replace_uarte_selection(
+    def test_coherent_previous_release_or_mixed_versions_cannot_replace_ecb_selection(
         self,
     ):
         versions = {
-            "sim-runner": "0.14.0",
-            "hil-runner": "0.19.0",
-            "embedded-trace": "0.19.0",
+            "sim-runner": "0.15.0",
+            "hil-runner": "0.20.0",
+            "embedded-trace": "0.20.0",
         }
         selections = [[name] for name in versions] + [list(versions)]
         for names in selections:
@@ -370,9 +374,9 @@ class SimulationRuntimeTests(unittest.TestCase):
                             for row in item["files"]
                             if row["path"]
                             not in {
-                                "sim_runner/uarte_dma.py",
-                                "sim_runner/assets/nrf52840-uarte-dma.repl",
-                                "embedded_trace/uarte_dma.py",
+                                "sim_runner/ecb.py",
+                                "sim_runner/assets/nrf52840-ecb.repl",
+                                "embedded_trace/ecb.py",
                             }
                         ]
                 with self.assertRaisesRegex(ValueError, "component identity"):

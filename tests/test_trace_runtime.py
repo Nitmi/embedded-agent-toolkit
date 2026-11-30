@@ -45,7 +45,7 @@ class TraceInspectionTests(unittest.TestCase):
             report = trace.inspect_environment(self.environment)
         self.assertTrue(report["ok"], report)
         self.assertEqual(report["status"], "payload_verified")
-        self.assertEqual(report["verified_files"], 33)
+        self.assertEqual(report["verified_files"], 34)
         for key in (
             "hardware_access",
             "executables_started",
@@ -98,7 +98,7 @@ class TraceInspectionTests(unittest.TestCase):
                 self.assertFalse(trace.inspect_environment(self.environment)["ok"])
 
     def test_metadata_is_part_of_payload_identity(self):
-        (self.site / "embedded_trace-0.20.0.dist-info/entry_points.txt").write_bytes(
+        (self.site / "embedded_trace-0.21.0.dist-info/entry_points.txt").write_bytes(
             b"wrong CLI"
         )
         self.assertFalse(trace.inspect_environment(self.environment)["ok"])
@@ -113,8 +113,8 @@ class TraceInspectionTests(unittest.TestCase):
                     path.unlink()
                 self.assertFalse(trace.inspect_environment(self.environment)["ok"])
 
-    def test_uarte_payload_cannot_be_missing_or_drifted(self):
-        path = self.site / "embedded_trace/uarte_dma.py"
+    def test_ecb_payload_cannot_be_missing_or_drifted(self):
+        path = self.site / "embedded_trace/ecb.py"
         for mode in ("drift", "missing"):
             with self.subTest(mode=mode):
                 if mode == "drift":
@@ -233,7 +233,7 @@ class TracePinAndCliTests(unittest.TestCase):
             selected = runtime.load_pin()["components"]["embedded-trace"]
             for field in ("version", "source_revision", "wheel", "files"):
                 self.assertEqual(standalone[field], selected[field])
-        self.assertEqual(standalone["version"], "0.20.0")
+        self.assertEqual(standalone["version"], "0.21.0")
 
     def test_audited_legacy_layout_remains_valid_but_cannot_hide_new_files(self):
         legacy = copy.deepcopy(trace.load_pin())
@@ -247,7 +247,7 @@ class TracePinAndCliTests(unittest.TestCase):
         legacy["files"] = [
             dict(
                 item,
-                path=item["path"].replace("-0.20.0.dist-info/", "-0.1.0.dist-info/"),
+                path=item["path"].replace("-0.21.0.dist-info/", "-0.1.0.dist-info/"),
             )
             for item in legacy["files"]
             if item["path"] in trace.LEGACY_PACKAGE_FILES
@@ -290,6 +290,9 @@ class TracePinAndCliTests(unittest.TestCase):
             for row in current["files"]
             if row["path"] == "embedded_trace/uarte_dma.py"
         )
+        ecb = next(
+            row for row in current["files"] if row["path"] == "embedded_trace/ecb.py"
+        )
         versions = (
             "0.13.1",
             "0.14.0",
@@ -298,6 +301,7 @@ class TracePinAndCliTests(unittest.TestCase):
             "0.17.0",
             "0.18.0",
             "0.19.0",
+            "0.20.0",
         )
         for version in versions:
             with self.subTest(version=version):
@@ -311,27 +315,33 @@ class TracePinAndCliTests(unittest.TestCase):
                 pin["files"] = [
                     row
                     for row in pin["files"]
-                    if row["path"] != "embedded_trace/uarte_dma.py"
-                    and (version == "0.19.0" or row["path"] != "embedded_trace/ppi.py")
+                    if row["path"] != "embedded_trace/ecb.py"
+                    and (version == "0.20.0" or row["path"] != uarte["path"])
+                    and (version in ("0.19.0", "0.20.0") or row["path"] != ppi["path"])
                     and (
-                        version in ("0.18.0", "0.19.0")
+                        version in ("0.18.0", "0.19.0", "0.20.0")
                         or row["path"] != "embedded_trace/gpiote.py"
                     )
                     and (
-                        version in ("0.17.0", "0.18.0", "0.19.0")
+                        version in ("0.17.0", "0.18.0", "0.19.0", "0.20.0")
                         or row["path"] != "embedded_trace/egu.py"
                     )
                     and (
-                        version in ("0.16.0", "0.17.0", "0.18.0", "0.19.0")
+                        version in ("0.16.0", "0.17.0", "0.18.0", "0.19.0", "0.20.0")
                         or row["path"] != "embedded_trace/rtc.py"
                     )
                 ]
                 for item in pin["files"]:
                     item["path"] = item["path"].replace(
-                        "-0.20.0.dist-info/", f"-{version}.dist-info/"
+                        "-0.21.0.dist-info/", f"-{version}.dist-info/"
                     )
                 self.assertEqual(trace.parse_pin(json.dumps(pin).encode()), pin)
-                pin["files"].append(uarte)
+                pin["files"].append(ecb)
+                with self.assertRaises(ValueError):
+                    trace.parse_pin(json.dumps(pin).encode())
+                if version == "0.20.0":
+                    continue
+                pin["files"][-1] = uarte
                 with self.assertRaises(ValueError):
                     trace.parse_pin(json.dumps(pin).encode())
                 if version != "0.19.0":

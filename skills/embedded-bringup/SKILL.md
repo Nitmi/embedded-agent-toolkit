@@ -52,6 +52,9 @@ For model-only UARTE1 EasyDMA RX startup, read
 [UARTE DMA simulation](../../docs/simulation-uarte-dma.md). Preserve descriptor,
 event and guarded-SRAM evidence; model input does not qualify physical DMA.
 
+For the nRF52840 ECB known-answer simulation, use the pinned Renode profile
+and public test vectors. See [ECB simulation](../../docs/simulation-ecb.md).
+
 ## Establish identities
 
 1. Run `python scripts/toolkit_doctor.py --json`. This is host-only and does not

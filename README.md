@@ -1,13 +1,13 @@
 # Embedded Agent Toolkit
 
-Local **0.43.0** adds [UARTE1 EasyDMA RX regressions](docs/simulation-uarte-dma.md)
-through published sim 0.15 / HIL 0.20 / Trace 0.20 (114 files). Descriptor, event
-and guarded-SRAM snapshots retain short-buffer/pointer-shift failures and unknowns.
+Local **0.44.0** adds [nRF52840 ECB known-answer and buffer-fault tests](docs/simulation-ecb.md)
+through published Sim 0.16 / HIL 0.21 / Trace 0.21 (117 files).
+[UARTE1 EasyDMA RX](docs/simulation-uarte-dma.md) retains descriptor and guard evidence.
 [PPI routing](docs/simulation-ppi.md),
 [GPIOTE inputs](docs/simulation-gpiote.md), [EGU](docs/simulation-egu.md), [RTC](docs/simulation-rtc.md), [Watchdog](docs/simulation-watchdog.md), [SPI / LM74](docs/simulation-spi.md), [TMP103](docs/simulation-sensors.md),
 [GPIO faults](docs/simulation-faults.md) and [WASM](docs/simulation-wasm.md)
 keep their separate model limits. Standalone and instrument routes use the same
-Trace 0.20; instruments retain lab 0.11 / HIL 0.12 and 101 files. Historical
+Trace 0.21. Instruments select lab 0.11 / HIL 0.12 / Trace 0.21 (102 files). Historical
 candidate modes, native station selection and default doctor remain independent.
 
 [![CI](https://github.com/Nitmi/embedded-agent-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Nitmi/embedded-agent-toolkit/actions/workflows/ci.yml)
@@ -37,10 +37,9 @@ BLE, and debug transports. Each component remains independently usable.
 
 ## Install the current release
 
-The current published Toolkit is [0.42.0](https://github.com/Nitmi/embedded-agent-toolkit/releases/tag/v0.42.0):
-simulation uses sim 0.14 / HIL 0.19 / Trace 0.19 (111 files); saved instrument
-evidence uses lab 0.11 / HIL 0.12 / Trace 0.19 (100 files). Local 0.43.0 above
-is not a published Toolkit release yet.
+[Toolkit 0.43.0](https://github.com/Nitmi/embedded-agent-toolkit/releases/tag/v0.43.0)
+uses Sim 0.15 / HIL 0.20 / Trace 0.20 (114 files) for simulation and
+lab 0.11 / HIL 0.12 / Trace 0.20 (101 files) for saved instrument evidence.
 
 For the selected Toolkit version, use `simulation_runtime.py inspect <venv> --json`.
 The v2 pin binds release URLs, tags, source commits and installed bytes without

@@ -69,6 +69,10 @@ For UARTE RX length, pointer or guard failures, read
 [UARTE DMA simulation](../../docs/simulation-uarte-dma.md). Compare raw descriptor,
 event, SRAM and guest spans while retaining native failures and unknowns.
 
+For a simulated ECB buffer or ciphertext mismatch, compare the guest BUILD,
+raw PRE/POST snapshots and both SRAM contexts. See
+[ECB simulation](../../docs/simulation-ecb.md).
+
 If the project supplies `.embedded/toolchain-lock.json`, validate it with the
 installed toolkit's `component_lock.py inspect`, pass it to doctor, and use only
 its hash-bound component paths. Do not let environment overrides mask that lock.

@@ -3,28 +3,28 @@
     "embedded-trace": {
       "files": [
         {
-          "path": "embedded_trace-0.20.0.dist-info/METADATA",
-          "sha256": "1b4558d3ccd7288355e29665ed60b97899b9c3ec66c83abd7a1f4c3c10cafe18",
-          "size": 10626
+          "path": "embedded_trace-0.21.0.dist-info/METADATA",
+          "sha256": "e9ebcf36157c0a3854bcdb39f29f87a84500659ab885e93f0690deb3c783a4dc",
+          "size": 10924
         },
         {
-          "path": "embedded_trace-0.20.0.dist-info/WHEEL",
+          "path": "embedded_trace-0.21.0.dist-info/WHEEL",
           "sha256": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848",
           "size": 87
         },
         {
-          "path": "embedded_trace-0.20.0.dist-info/entry_points.txt",
+          "path": "embedded_trace-0.21.0.dist-info/entry_points.txt",
           "sha256": "e180a3647b9cfcfff5b791785e23468834bc0ddc426fbdd7c84fc51797e71dcd",
           "size": 59
         },
         {
-          "path": "embedded_trace-0.20.0.dist-info/licenses/LICENSE",
+          "path": "embedded_trace-0.21.0.dist-info/licenses/LICENSE",
           "sha256": "cd24e7704a2b7505c01595eb602ad9be91edbb95650364fb428b2150c7044559",
           "size": 1062
         },
         {
           "path": "embedded_trace/__init__.py",
-          "sha256": "ecad9aa529eeed592d39747d6e421792e1fb8753ee2c36a5a057d8de10726d36",
+          "sha256": "0d8a01c1ab5018f842f179ca9e49bc79bbb210815edf0f8e3a4661754adb564b",
           "size": 66
         },
         {
@@ -53,6 +53,11 @@
           "size": 6923
         },
         {
+          "path": "embedded_trace/ecb.py",
+          "sha256": "ec4f0ee96a9709b740d94a78af52c33a54712cdd16e1bbaf2394bcc59a9a4d2d",
+          "size": 12310
+        },
+        {
           "path": "embedded_trace/egu.py",
           "sha256": "9fbd1df892bbd598bc29505f5abc6a3faebb69629a1dfcdcb4db6d21509fe797",
           "size": 11776
@@ -69,8 +74,8 @@
         },
         {
           "path": "embedded_trace/instrument.py",
-          "sha256": "4c056b82ace89bb2f7f8fe1e82a63eeacd62fe22dbf05be78cd74d57daece15d",
-          "size": 15270
+          "sha256": "2c8bc86568a2c97f71b633df056d3d73e28f792127d19b66f7eef022e6af8164",
+          "size": 15292
         },
         {
           "path": "embedded_trace/load.py",
@@ -79,8 +84,8 @@
         },
         {
           "path": "embedded_trace/load_protocol.py",
-          "sha256": "d618eb4665ccf1c1e12fa3af24afc3dde3db85cc379396a2fd13142518ecc4d6",
-          "size": 24477
+          "sha256": "4171f2244bcea888c1a0dc6737b14ef9ffa75b3279925288a2ddc58a491e9405",
+          "size": 24499
         },
         {
           "path": "embedded_trace/ppi.py",
@@ -89,13 +94,13 @@
         },
         {
           "path": "embedded_trace/query.py",
-          "sha256": "f888e1a89e1dbce63d2fc4dc5211eca29befa9801f9c8fc0765988ae34dab58b",
-          "size": 32438
+          "sha256": "293674e088138cb01ee9e348ca5466b01b226b160e101f2e04d4a464aa0adbfb",
+          "size": 33327
         },
         {
           "path": "embedded_trace/report.py",
-          "sha256": "9af9bc7e4cacdcd3e86e0fe6368bc0a78fb06babbed2eff945a7205757af13de",
-          "size": 9827
+          "sha256": "fb0fa82edd0f6f3cb8c29794ac8353540454708d0c64b381e095f66040dfdd24",
+          "size": 10056
         },
         {
           "path": "embedded_trace/rtc.py",
@@ -109,13 +114,13 @@
         },
         {
           "path": "embedded_trace/schemas/instrument-report.schema.json",
-          "sha256": "ccdede247cb1699b4de5bbd4c024958d9385999328f7b7e8188416465d35ef5e",
-          "size": 5579
+          "sha256": "2e16583ac369f1efb39378e18867101e678359e3a56aa27e8bf0059f92a165f4",
+          "size": 5589
         },
         {
           "path": "embedded_trace/schemas/load-report.schema.json",
-          "sha256": "9994423c28f1057d24c1d4713c829ede88713eb47a3ff6d6e0d9a866ff34b24e",
-          "size": 9116
+          "sha256": "f3926f1636b418b89fadc3070b91857d8fb6c641f842123d0e4acd13c5442a38",
+          "size": 9126
         },
         {
           "path": "embedded_trace/schemas/result.v1.schema.json",
@@ -124,8 +129,8 @@
         },
         {
           "path": "embedded_trace/schemas/thermal-report.schema.json",
-          "sha256": "c33f681c41423e3f3e0264cc12b489d6e2736a019566cebda6dfbb73291da4dd",
-          "size": 8298
+          "sha256": "055fccaa7ddaabffe323b6df1e72dc2a461495d104a328e8120a205316bc7f89",
+          "size": 8308
         },
         {
           "path": "embedded_trace/schemas/timeline.v1.schema.json",
@@ -134,13 +139,13 @@
         },
         {
           "path": "embedded_trace/schemas/waveform-report.schema.json",
-          "sha256": "29a3c92fc0ed0788c474f2c09bd56de4497b223bdfe5bc61a9915458417e7680",
-          "size": 5205
+          "sha256": "6b86895df6f810f673da178322463086155f8408bf8ccbfd8e6d99d5b6da6358",
+          "size": 5215
         },
         {
           "path": "embedded_trace/simulation.py",
-          "sha256": "459312d7651e09bda5d28893058b9b10836288b26e4277a024de33878c18c4ab",
-          "size": 72172
+          "sha256": "ca709d9f92a5f6868c4e95431b8da38a0f38ee266f913cb8ab37f1bac0eeebaa",
+          "size": 73628
         },
         {
           "path": "embedded_trace/thermal.py",
@@ -149,8 +154,8 @@
         },
         {
           "path": "embedded_trace/thermal_protocol.py",
-          "sha256": "04a30488af9ac91f3789702b15be1198618da0031cefab5e3c4517e7e24bf437",
-          "size": 26321
+          "sha256": "753b5f29a68b845861b8a5a2cdf90062aba699c8258630ff4522abfe8838de67",
+          "size": 26343
         },
         {
           "path": "embedded_trace/timeline.py",
@@ -164,46 +169,46 @@
         },
         {
           "path": "embedded_trace/waveform.py",
-          "sha256": "83f26ace53ca67ef14cedf31f13c67cc0dd2f03afe913e2830b5a07791f92c3e",
-          "size": 17213
+          "sha256": "bc908d84b72b4865a3a083a7e3ced807e08255de01e503ae9b5ccf5671030d07",
+          "size": 17235
         }
       ],
       "repository": "Nitmi/embedded-trace",
-      "source_ref": "refs/tags/v0.20.0",
-      "source_revision": "33319f348c62ca7168faddf9e4271213ffabc94c",
+      "source_ref": "refs/tags/v0.21.0",
+      "source_revision": "4a036a918059557600ce9dc1812949c44383d03f",
       "status": "published",
-      "version": "0.20.0",
+      "version": "0.21.0",
       "wheel": {
-        "name": "embedded_trace-0.20.0-py3-none-any.whl",
-        "sha256": "06706c2b0e0fc7b97e1e9a4dee90dd9aedcc09e9b557dcaca3c747549d740fbd",
-        "url": "https://github.com/Nitmi/embedded-trace/releases/download/v0.20.0/embedded_trace-0.20.0-py3-none-any.whl"
+        "name": "embedded_trace-0.21.0-py3-none-any.whl",
+        "sha256": "ed502887efac12024e9985e298e247fc1fb1939d3ca1da4b502a9c6f25bfea39",
+        "url": "https://github.com/Nitmi/embedded-trace/releases/download/v0.21.0/embedded_trace-0.21.0-py3-none-any.whl"
       }
     },
     "hil-runner": {
       "files": [
         {
-          "path": "embedded_hil_runner-0.20.0.dist-info/METADATA",
-          "sha256": "e62a980178e35674815c821b290a2155139ce9fc4dc3f3d16590e8468c58015e",
-          "size": 13442
+          "path": "embedded_hil_runner-0.21.0.dist-info/METADATA",
+          "sha256": "3e0a270d6b310a34181dd37a5ae8506502bb759622a7633373690bf88a0be228",
+          "size": 13760
         },
         {
-          "path": "embedded_hil_runner-0.20.0.dist-info/WHEEL",
+          "path": "embedded_hil_runner-0.21.0.dist-info/WHEEL",
           "sha256": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848",
           "size": 87
         },
         {
-          "path": "embedded_hil_runner-0.20.0.dist-info/entry_points.txt",
+          "path": "embedded_hil_runner-0.21.0.dist-info/entry_points.txt",
           "sha256": "7c769c154ed617bd7476f3c91d085a05958f386bc8eeac2672866e191bda34cb",
           "size": 51
         },
         {
-          "path": "embedded_hil_runner-0.20.0.dist-info/licenses/LICENSE",
+          "path": "embedded_hil_runner-0.21.0.dist-info/licenses/LICENSE",
           "sha256": "cd24e7704a2b7505c01595eb602ad9be91edbb95650364fb428b2150c7044559",
           "size": 1062
         },
         {
           "path": "hil_runner/__init__.py",
-          "sha256": "cd4b4049ff7db95434495d4c497b9e1f4ff74c4c67586f8d406af5faf2854f5c",
+          "sha256": "8c48178599c47aa0ed336c6437307e410c74ca4f01efb1acca8074f419f2ddd9",
           "size": 89
         },
         {
@@ -228,8 +233,8 @@
         },
         {
           "path": "hil_runner/instrument.py",
-          "sha256": "a830b92ca3debe19b2acc0717c3f0c997709d94f853bb8ed5e98cfaf65cfb376",
-          "size": 17892
+          "sha256": "ea10d1878882fb90bf54d99c9d282b1f1163a5848524e8d7a037810ab664a7d9",
+          "size": 17914
         },
         {
           "path": "hil_runner/lease.py",
@@ -243,8 +248,8 @@
         },
         {
           "path": "hil_runner/load_protocol.py",
-          "sha256": "d618eb4665ccf1c1e12fa3af24afc3dde3db85cc379396a2fd13142518ecc4d6",
-          "size": 24477
+          "sha256": "4171f2244bcea888c1a0dc6737b14ef9ffa75b3279925288a2ddc58a491e9405",
+          "size": 24499
         },
         {
           "path": "hil_runner/managed.py",
@@ -258,8 +263,8 @@
         },
         {
           "path": "hil_runner/schemas/instrument-report.schema.json",
-          "sha256": "ccdede247cb1699b4de5bbd4c024958d9385999328f7b7e8188416465d35ef5e",
-          "size": 5579
+          "sha256": "2e16583ac369f1efb39378e18867101e678359e3a56aa27e8bf0059f92a165f4",
+          "size": 5589
         },
         {
           "path": "hil_runner/schemas/instrument-spec.schema.json",
@@ -268,8 +273,8 @@
         },
         {
           "path": "hil_runner/schemas/load-report.schema.json",
-          "sha256": "9994423c28f1057d24c1d4713c829ede88713eb47a3ff6d6e0d9a866ff34b24e",
-          "size": 9116
+          "sha256": "f3926f1636b418b89fadc3070b91857d8fb6c641f842123d0e4acd13c5442a38",
+          "size": 9126
         },
         {
           "path": "hil_runner/schemas/load-spec.schema.json",
@@ -278,8 +283,8 @@
         },
         {
           "path": "hil_runner/schemas/managed-plan.schema.json",
-          "sha256": "790bf587ec0f9d846ac73f0ad85d639690ed618fbfff61dc9687221bbd4f3092",
-          "size": 3740
+          "sha256": "d8aae3e1e9647aaf6f594f15f1559dc1ebc7c129c004c66d96666f2bcc7c999b",
+          "size": 3750
         },
         {
           "path": "hil_runner/schemas/managed-result.schema.json",
@@ -298,8 +303,8 @@
         },
         {
           "path": "hil_runner/schemas/simulation-plan.schema.json",
-          "sha256": "45c57d4d28290194ad5ad241b2c195286a1d6a6489a581e22a2a214d42b0deb8",
-          "size": 2630
+          "sha256": "5c4bd50e66dfd05378e47b8779cd7429f8bba84ee8d8a89040b10bf50b469f72",
+          "size": 2712
         },
         {
           "path": "hil_runner/schemas/simulation-report.schema.json",
@@ -313,8 +318,8 @@
         },
         {
           "path": "hil_runner/schemas/thermal-report.schema.json",
-          "sha256": "c33f681c41423e3f3e0264cc12b489d6e2736a019566cebda6dfbb73291da4dd",
-          "size": 8298
+          "sha256": "055fccaa7ddaabffe323b6df1e72dc2a461495d104a328e8120a205316bc7f89",
+          "size": 8308
         },
         {
           "path": "hil_runner/schemas/thermal-spec.schema.json",
@@ -323,8 +328,8 @@
         },
         {
           "path": "hil_runner/schemas/waveform-report.schema.json",
-          "sha256": "29a3c92fc0ed0788c474f2c09bd56de4497b223bdfe5bc61a9915458417e7680",
-          "size": 5205
+          "sha256": "6b86895df6f810f673da178322463086155f8408bf8ccbfd8e6d99d5b6da6358",
+          "size": 5215
         },
         {
           "path": "hil_runner/schemas/waveform-spec.schema.json",
@@ -343,8 +348,8 @@
         },
         {
           "path": "hil_runner/simulation.py",
-          "sha256": "d7a0bde2ea5832425e072340059f5f4a80163614f28a8c6f9215732345a0f349",
-          "size": 63151
+          "sha256": "0279dcc036a6f87bbcee250771057179f2ac4ed4d3a944a266e181eb5d306477",
+          "size": 66782
         },
         {
           "path": "hil_runner/thermal.py",
@@ -353,13 +358,13 @@
         },
         {
           "path": "hil_runner/thermal_protocol.py",
-          "sha256": "04a30488af9ac91f3789702b15be1198618da0031cefab5e3c4517e7e24bf437",
-          "size": 26321
+          "sha256": "753b5f29a68b845861b8a5a2cdf90062aba699c8258630ff4522abfe8838de67",
+          "size": 26343
         },
         {
           "path": "hil_runner/waveform.py",
-          "sha256": "d17a44d53bcc55567f4757f211ffc14abf9f256729b9ced0c0df6a8a32396a78",
-          "size": 25239
+          "sha256": "3c42bbf79dd8cc6048681df30a33a18fb58cc2fead82526671d56551d2a09d2f",
+          "size": 25261
         },
         {
           "path": "hil_runner/winjob.py",
@@ -368,41 +373,41 @@
         }
       ],
       "repository": "Nitmi/hil-runner",
-      "source_ref": "refs/tags/v0.20.0",
-      "source_revision": "a278ef4a66607a87908fca748a5651b3a0410a23",
+      "source_ref": "refs/tags/v0.21.0",
+      "source_revision": "7c51edf0d0d5adb3fc0d98f5c07079c9e35461df",
       "status": "published",
-      "version": "0.20.0",
+      "version": "0.21.0",
       "wheel": {
-        "name": "embedded_hil_runner-0.20.0-py3-none-any.whl",
-        "sha256": "d1f13525632912ec3950a924ec98519982b0ce6fee50f621b8e247c961a3cf0d",
-        "url": "https://github.com/Nitmi/hil-runner/releases/download/v0.20.0/embedded_hil_runner-0.20.0-py3-none-any.whl"
+        "name": "embedded_hil_runner-0.21.0-py3-none-any.whl",
+        "sha256": "72239f0b9ed9728de227802f69241404fa3846beffa21d10a69fb391338e7642",
+        "url": "https://github.com/Nitmi/hil-runner/releases/download/v0.21.0/embedded_hil_runner-0.21.0-py3-none-any.whl"
       }
     },
     "sim-runner": {
       "files": [
         {
-          "path": "embedded_sim_runner-0.15.0.dist-info/METADATA",
-          "sha256": "77d19b58da469a13ad3d7cb81c480650b96afab56160cf3cb3d003a24d3fe9cc",
-          "size": 12087
+          "path": "embedded_sim_runner-0.16.0.dist-info/METADATA",
+          "sha256": "2b6118d0abec57634eed002809e08785c427a692e201b9e81dc7cff9b26f5632",
+          "size": 12585
         },
         {
-          "path": "embedded_sim_runner-0.15.0.dist-info/WHEEL",
+          "path": "embedded_sim_runner-0.16.0.dist-info/WHEEL",
           "sha256": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848",
           "size": 87
         },
         {
-          "path": "embedded_sim_runner-0.15.0.dist-info/entry_points.txt",
+          "path": "embedded_sim_runner-0.16.0.dist-info/entry_points.txt",
           "sha256": "eeaa2a7cdeec89db2b002a0fe7e2576da546cc981381be3645ebb51a3fdbe859",
           "size": 51
         },
         {
-          "path": "embedded_sim_runner-0.15.0.dist-info/licenses/LICENSE",
+          "path": "embedded_sim_runner-0.16.0.dist-info/licenses/LICENSE",
           "sha256": "cd24e7704a2b7505c01595eb602ad9be91edbb95650364fb428b2150c7044559",
           "size": 1062
         },
         {
           "path": "sim_runner/__init__.py",
-          "sha256": "cec9556c1c0627134164fabce87ab8adf86c9386da15ab996d45ad4ced55f21c",
+          "sha256": "bbdecfdf1aeaba54ad6e6f954321be1743f5b3fa87ac8a61d3e86516fddb14ae",
           "size": 84
         },
         {
@@ -434,6 +439,11 @@
           "path": "sim_runner/assets/esp_wasm_runner.mjs",
           "sha256": "0f12ba11633fbf5c88082a916bff178e7bb970d4193387ac076f0423612e9634",
           "size": 3040
+        },
+        {
+          "path": "sim_runner/assets/nrf52840-ecb.repl",
+          "sha256": "54ad8c79526b7fb61000447cb5c2c3bb091595462014b917c9d8464664efed1b",
+          "size": 500
         },
         {
           "path": "sim_runner/assets/nrf52840-egu.repl",
@@ -492,13 +502,18 @@
         },
         {
           "path": "sim_runner/cli.py",
-          "sha256": "a0a869d3aa04cb4a2ea363310b8b2c32217f35aa802cf620f8098edc6843a597",
-          "size": 15519
+          "sha256": "319392ef6639dee416a793b539165785c6bce272c9f79618d9045bdffc2d5a89",
+          "size": 16043
         },
         {
           "path": "sim_runner/common.py",
           "sha256": "0feff62aef1d3d1d326ca92602e9f2544a870c21a4cdc8f1a145d9f741d52c1b",
           "size": 2548
+        },
+        {
+          "path": "sim_runner/ecb.py",
+          "sha256": "8eed5dedf036486bb3d02aa173dc046dbfb5a934557b8e5269d1595f0c92c861",
+          "size": 16788
         },
         {
           "path": "sim_runner/egu.py",
@@ -602,14 +617,14 @@
         }
       ],
       "repository": "Nitmi/sim-runner",
-      "source_ref": "refs/tags/v0.15.0",
-      "source_revision": "1d185ec695340410def3c5620c9d486d1625d644",
+      "source_ref": "refs/tags/v0.16.0",
+      "source_revision": "c4777d00b720a6af8b066d3c84705e4d5a93673f",
       "status": "published",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "wheel": {
-        "name": "embedded_sim_runner-0.15.0-py3-none-any.whl",
-        "sha256": "57b5a61782b5afc82c0a9db64b49562e35aa9531404e3cbf52f96f4708d195bc",
-        "url": "https://github.com/Nitmi/sim-runner/releases/download/v0.15.0/embedded_sim_runner-0.15.0-py3-none-any.whl"
+        "name": "embedded_sim_runner-0.16.0-py3-none-any.whl",
+        "sha256": "a8aed2c3f350b25b6b7e87dff4137caec90471ddd6a2a6927cda71ef0f09efff",
+        "url": "https://github.com/Nitmi/sim-runner/releases/download/v0.16.0/embedded_sim_runner-0.16.0-py3-none-any.whl"
       }
     }
   },

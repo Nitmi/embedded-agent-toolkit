@@ -68,6 +68,7 @@ REQUIRED_FILES = {
     "docs/simulation-gpiote.md",
     "docs/simulation-ppi.md",
     "docs/simulation-uarte-dma.md",
+    "docs/simulation-ecb.md",
     "docs/simulation-wasm.md",
     "docs/embedded-trace.md",
     "docs/hil-runner.md",

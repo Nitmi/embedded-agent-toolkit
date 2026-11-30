@@ -1,11 +1,13 @@
 # Versioned releases
 
-Local 0.43.0 adds [UARTE1 EasyDMA RX and descriptor faults](simulation-uarte-dma.md),
-with published sim0.15/HIL0.20/Trace0.20 and 114 simulation payload files.
-Instrument routing retains lab0.11/HIL0.12 and selects Trace0.20 (101 files);
-standalone Trace selects that same 33-file payload. Historical 69/74-file modes,
-native component catalog, managed HIL pins and workstation locks stay independent.
-Toolkit0.43 is local until its own CI/provenance and publication complete.
+Local 0.44.0 adds [ECB known-answer and buffer-fault tests](simulation-ecb.md)
+with published Sim 0.16 / HIL 0.21 / Trace 0.21 and 117 simulation payload files.
+Instruments use lab 0.11 / HIL 0.12 / Trace 0.21 (102 files), and standalone Trace
+selects the same 34-file payload.
+
+Published [0.43.0](https://github.com/Nitmi/embedded-agent-toolkit/releases/tag/v0.43.0)
+introduces [UARTE1 EasyDMA RX and descriptor faults](simulation-uarte-dma.md)
+with Sim 0.15 / HIL 0.20 / Trace 0.20 (114 simulation files) and 101 instrument files.
 
 Published [0.42.0](https://github.com/Nitmi/embedded-agent-toolkit/releases/tag/v0.42.0)
 routes [PPI](simulation-ppi.md) through sim0.14/HIL0.19/Trace0.19 (111 simulation

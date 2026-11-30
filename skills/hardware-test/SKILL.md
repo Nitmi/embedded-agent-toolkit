@@ -86,6 +86,10 @@ For UARTE1 EasyDMA RX or descriptor-fault regressions, read
 [UARTE DMA simulation](../../docs/simulation-uarte-dma.md). Preserve raw snapshots,
 guest spans and failed nominal outcomes; reuse the agreed task authorization.
 
+For fixed ECB AES-128 known-answer tests, use separate nominal and fault suites
+and retain the native verdict and raw evidence. See
+[ECB simulation](../../docs/simulation-ecb.md).
+
 If the project supplies `.embedded/toolchain-lock.json`, validate it with the
 installed toolkit's `component_lock.py inspect`, pass it to doctor, and use only
 its hash-bound component paths. Do not let environment overrides mask that lock.

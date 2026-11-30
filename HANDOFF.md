@@ -4,6 +4,21 @@ Read this file and AGENTS.md before starting another task.
 
 ## Current local work
 
+- Local 0.44.0 on feat/published-ecb-simulation uses published Sim 0.16,
+  HIL 0.21 and Trace 0.21. Simulation binds 117 files (46/37/34).
+  Instruments pin lab 0.11, HIL 0.12 and Trace 0.21 (102 files).
+  Standalone Trace pins the same 34 files.
+- Use docs/simulation-ecb.md for the fixed nRF52840 public-vector regression
+  and its two buffer faults. Preserve native failures, unknowns, guest BUILD,
+  and all raw observations. Model diagnostics and physical crypto assurance
+  are independent. Trace 0.20 retains its version-specific 33-file layout.
+- Evidence is recorded in D:/Code/tmp/toolkit-ecb-0440-20261130. The
+  previously verified formal ECB installations supply both simulation
+  environments and their 55 saved results per Python. The instrument and
+  plugin installations use isolated candidate paths.
+- When inspecting globs in PowerShell, pass the directory to rg with -g
+  rather than passing an unexpanded wildcard path.
+
 - Local0.43.0 on feat/published-uarte-dma-simulation routes published Sim0.15 /
   HIL0.20 / Trace0.20:114 files (44/37/33). Instruments retain lab0.11/HIL0.12
   with the same Trace0.20 for101 files; standalone33. Pins derive from formal
