@@ -90,6 +90,10 @@ For fixed ECB AES-128 known-answer tests, use separate nominal and fault suites
 and retain the native verdict and raw evidence. See
 [ECB simulation](../../docs/simulation-ecb.md).
 
+For nRF52840 CLOCK start/stop and IRQ0 regressions, use the fixed
+[CLOCK workflow](../../docs/simulation-clock.md). Preserve the native failure
+and remaining `not_run` cases even when the fault effect is observed.
+
 If the project supplies `.embedded/toolchain-lock.json`, validate it with the
 installed toolkit's `component_lock.py inspect`, pass it to doctor, and use only
 its hash-bound component paths. Do not let environment overrides mask that lock.

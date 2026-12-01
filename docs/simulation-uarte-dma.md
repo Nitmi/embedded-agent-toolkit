@@ -1,19 +1,19 @@
 # UARTE1 EasyDMA RX and descriptor faults
 
-Toolkit 0.44.0 routes published sim-runner 0.16.0, HIL Runner 0.21.0 and
-Embedded Trace 0.21.0 for `nrf52840-uarte-dma-v1`. The fixed Renode 1.17 model
+Toolkit 0.45.0 routes published sim-runner 0.17.0, HIL Runner 0.22.0 and
+Embedded Trace 0.22.0 for `nrf52840-uarte-dma-v1`. The fixed Renode 1.17 model
 supplies eight four-byte inputs to UARTE1 and compares paused descriptor,
 event and SRAM snapshots with the guest's reports through separate UART0.
 
 ## Select and plan
 
 Follow [simulation setup](simulation.md) to authenticate the exact wheels.
-The default pin checks 117 installed files: sim 46, HIL 37 and Trace 34.
+The default pin checks 120 installed files: sim 48, HIL 37 and Trace 35.
 Static inspection checks their bytes without importing components, executing
 their interpreter/backend or verifying signatures. Older published environments
 and historical candidate modes cannot satisfy this selection.
 
-Build simulation-only firmware with sim-runner 0.16.0's
+Build simulation-only firmware with sim-runner 0.17.0's
 `examples/nrf52840-uarte-dma/build.py` into a new directory, or select compatible
 Cortex-M4 raw BIN firmware with an exact SHA-256 and BUILD marker.
 
@@ -31,8 +31,8 @@ $python = '<simulation-venv>\Scripts\python.exe'
 `--fault` is required, including `none`. Continue with native inspect-plan,
 run and inspect-report from the simulation guide. Preserve the independent
 `embedded-sim-runner.uarte-dma-plan.v1` and `uarte-dma-report.v1` schemas.
-For ordered UARTE or mixed-profile suites, use HIL 0.21.0's
-`embedded-hil-runner.simulation-spec.v1` and the exact sim 0.16.0 wheel.
+For ordered UARTE or mixed-profile suites, use HIL 0.22.0's
+`embedded-hil-runner.simulation-spec.v1` and the exact sim 0.17.0 wheel.
 HIL preflights the whole suite, runs each case once and stops on failed or
 indeterminate evidence, retaining later cases as not run. Put negative paths
 in separate suites; reuse the agreed development-task scope without per-case
@@ -56,7 +56,7 @@ Wrong BUILD retains available model observations without establishing guest
 identity or fault effect. Unsupported MMIO retains `MODEL_COVERAGE_FAILED`
 with unevaluated assertions. Neither is a successful nominal regression.
 
-Trace 0.21.0 preserves hash-bound raw 12-field observation spans, guest
+Trace 0.22.0 preserves hash-bound raw 12-field observation spans, guest
 word/amount/guard spans and descriptor request markers. Full, filtered, empty
 and Markdown views keep native failures and unknowns. Trace checks structure
 and raw-byte representation; it does not rerun native firmware policy. Keep
@@ -74,4 +74,4 @@ Bounds remain one owned process, a 30 s host timeout, 1 MiB per capture file
 and a 1024 MiB Windows Job ceiling. Sixteen snapshots add 192 numeric
 observations. Keep host startup/run cost, warm evaluation/inspection cost and
 virtual time separate; static payload inspection still reads every pinned
-file. See the component's [profile limits](https://github.com/Nitmi/sim-runner/blob/v0.16.0/docs/nrf52840-uarte-dma.md).
+file. See the component's [profile limits](https://github.com/Nitmi/sim-runner/blob/v0.17.0/docs/nrf52840-uarte-dma.md).

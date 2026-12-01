@@ -55,6 +55,9 @@ event and guarded-SRAM evidence; model input does not qualify physical DMA.
 For the nRF52840 ECB known-answer simulation, use the pinned Renode profile
 and public test vectors. See [ECB simulation](../../docs/simulation-ecb.md).
 
+For nRF52840 HFCLK/LFCLK startup and IRQ0 in Renode, use the
+[CLOCK simulation guide](../../docs/simulation-clock.md).
+
 ## Establish identities
 
 1. Run `python scripts/toolkit_doctor.py --json`. This is host-only and does not

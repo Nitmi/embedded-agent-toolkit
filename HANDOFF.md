@@ -4,6 +4,18 @@ Read this file and AGENTS.md before starting another task.
 
 ## Current local work
 
+- Local 0.45.0 on feat/published-clock-simulation uses published Sim 0.17,
+  HIL 0.22 and Trace 0.22. Simulation binds 120 files (48/37/35).
+  Instruments use lab 0.11, HIL 0.12 and Trace 0.22 (103 files).
+  Standalone Trace uses the same 35 files; Trace 0.21 retains its own 34-file
+  inventory. The CLOCK guide covers IRQ0, the five snapshots and failure
+  stops. Reports can retain failure and fault effects in an empty query.
+- Evidence is in D:/Code/tmp/toolkit-clock-0450-20261201. The pin generator
+  must preserve the instrument schema's project field when updating its
+  Trace entry. Validate all three generated manifests before writing them.
+  The formal CLOCK simulation installs and the 52 matching historical
+  instrument views per Python supply the software acceptance records.
+
 - Local 0.44.0 on feat/published-ecb-simulation uses published Sim 0.16,
   HIL 0.21 and Trace 0.21. Simulation binds 117 files (46/37/34).
   Instruments pin lab 0.11, HIL 0.12 and Trace 0.21 (102 files).

@@ -1,12 +1,12 @@
 # nRF52840 ECB known-answer and buffer-fault simulation
 
-Toolkit 0.44.0 selects published Sim Runner 0.16.0, HIL Runner 0.21.0 and
-Embedded Trace 0.21.0. Follow [simulation setup](simulation.md) to authenticate
-the wheels and inspect the 117 pinned files in the isolated environment.
+Toolkit 0.45.0 selects published Sim Runner 0.17.0, HIL Runner 0.22.0 and
+Embedded Trace 0.22.0. Follow [simulation setup](simulation.md) to authenticate
+the wheels and inspect the 120 pinned files in the isolated environment.
 
 ## Plan a simulation
 
-Build the public-vector fixture from Sim Runner 0.16.0's
+Build the public-vector fixture from Sim Runner 0.17.0's
 `examples/nrf52840-ecb/build.py` in a fresh directory. The fixture exercises
 the fixed Renode 1.17.0 model with four NIST AES-128 known-answer vectors,
 each used twice. Use only public test vectors and bind the firmware hash,
@@ -26,7 +26,7 @@ $python = '<simulation-venv>\Scripts\python.exe'
 Always select a fault explicitly, including `none`. Use the native
 `embedded-sim-runner.ecb-plan.v1` and `embedded-sim-runner.ecb-report.v1` schemas
 and pass the plan/report SHA-256 to the native commands. For suites, bind
-the exact Sim Runner 0.16.0 wheel in HIL's `simulation-spec.v1`. HIL preflights
+the exact Sim Runner 0.17.0 wheel in HIL's `simulation-spec.v1`. HIL preflights
 the entire suite, attempts each case once and stops on failure. Put separate
 negative paths in separate suites so each can produce evidence.
 
@@ -47,7 +47,7 @@ negative paths in separate suites so each can produce evidence.
 The pinned model handles START synchronously and lacks STOP/ERROR behavior.
 Physical crypto, timing, IRQ/PPI, key protection, power and side-channel
 qualification remain false. These public-vector checks cover the model and
-guest buffer handling. See the [component profile and limits](https://github.com/Nitmi/sim-runner/blob/v0.16.0/docs/nrf52840-ecb.md).
+guest buffer handling. See the [component profile and limits](https://github.com/Nitmi/sim-runner/blob/v0.17.0/docs/nrf52840-ecb.md).
 
 The profile retains the 30 s host timeout, 1 MiB per capture file and 1024 MiB
 Windows Job ceiling. Trace caps each raw model span at 16 KiB and each guest

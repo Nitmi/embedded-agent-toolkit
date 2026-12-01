@@ -45,7 +45,7 @@ class TraceInspectionTests(unittest.TestCase):
             report = trace.inspect_environment(self.environment)
         self.assertTrue(report["ok"], report)
         self.assertEqual(report["status"], "payload_verified")
-        self.assertEqual(report["verified_files"], 34)
+        self.assertEqual(report["verified_files"], 35)
         for key in (
             "hardware_access",
             "executables_started",
@@ -98,7 +98,7 @@ class TraceInspectionTests(unittest.TestCase):
                 self.assertFalse(trace.inspect_environment(self.environment)["ok"])
 
     def test_metadata_is_part_of_payload_identity(self):
-        (self.site / "embedded_trace-0.21.0.dist-info/entry_points.txt").write_bytes(
+        (self.site / "embedded_trace-0.22.0.dist-info/entry_points.txt").write_bytes(
             b"wrong CLI"
         )
         self.assertFalse(trace.inspect_environment(self.environment)["ok"])
@@ -233,7 +233,7 @@ class TracePinAndCliTests(unittest.TestCase):
             selected = runtime.load_pin()["components"]["embedded-trace"]
             for field in ("version", "source_revision", "wheel", "files"):
                 self.assertEqual(standalone[field], selected[field])
-        self.assertEqual(standalone["version"], "0.21.0")
+        self.assertEqual(standalone["version"], "0.22.0")
 
     def test_audited_legacy_layout_remains_valid_but_cannot_hide_new_files(self):
         legacy = copy.deepcopy(trace.load_pin())
@@ -247,7 +247,7 @@ class TracePinAndCliTests(unittest.TestCase):
         legacy["files"] = [
             dict(
                 item,
-                path=item["path"].replace("-0.21.0.dist-info/", "-0.1.0.dist-info/"),
+                path=item["path"].replace("-0.22.0.dist-info/", "-0.1.0.dist-info/"),
             )
             for item in legacy["files"]
             if item["path"] in trace.LEGACY_PACKAGE_FILES
@@ -293,6 +293,31 @@ class TracePinAndCliTests(unittest.TestCase):
         ecb = next(
             row for row in current["files"] if row["path"] == "embedded_trace/ecb.py"
         )
+        clock = next(
+            row
+            for row in current["files"]
+            if row["path"] == "embedded_trace/clock_simulation.py"
+        )
+        previous = copy.deepcopy(current)
+        previous["version"] = "0.21.0"
+        previous_wheel = "embedded_trace-0.21.0-py3-none-any.whl"
+        previous["wheel"].update(
+            name=previous_wheel,
+            url="https://github.com/Nitmi/embedded-trace/releases/download/v0.21.0/"
+            + previous_wheel,
+        )
+        previous["files"] = [
+            dict(
+                row,
+                path=row["path"].replace("-0.22.0.dist-info/", "-0.21.0.dist-info/"),
+            )
+            for row in previous["files"]
+            if row["path"] != clock["path"]
+        ]
+        self.assertEqual(trace.parse_pin(json.dumps(previous).encode()), previous)
+        previous["files"].append(clock)
+        with self.assertRaises(ValueError):
+            trace.parse_pin(json.dumps(previous).encode())
         versions = (
             "0.13.1",
             "0.14.0",
@@ -315,7 +340,7 @@ class TracePinAndCliTests(unittest.TestCase):
                 pin["files"] = [
                     row
                     for row in pin["files"]
-                    if row["path"] != "embedded_trace/ecb.py"
+                    if row["path"] not in (ecb["path"], clock["path"])
                     and (version == "0.20.0" or row["path"] != uarte["path"])
                     and (version in ("0.19.0", "0.20.0") or row["path"] != ppi["path"])
                     and (
@@ -333,7 +358,7 @@ class TracePinAndCliTests(unittest.TestCase):
                 ]
                 for item in pin["files"]:
                     item["path"] = item["path"].replace(
-                        "-0.21.0.dist-info/", f"-{version}.dist-info/"
+                        "-0.22.0.dist-info/", f"-{version}.dist-info/"
                     )
                 self.assertEqual(trace.parse_pin(json.dumps(pin).encode()), pin)
                 pin["files"].append(ecb)

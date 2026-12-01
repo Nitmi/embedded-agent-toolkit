@@ -1,6 +1,10 @@
 # Versioned releases
 
-Local 0.44.0 adds [ECB known-answer and buffer-fault tests](simulation-ecb.md)
+Local 0.45.0 adds [nRF52840 CLOCK startup and IRQ tests](simulation-clock.md)
+with published Sim 0.17 / HIL 0.22 / Trace 0.22. The simulation, instrument
+and standalone Trace routes bind 120, 103 and 35 installed files respectively.
+
+Version 0.44.0 adds [ECB known-answer and buffer-fault tests](simulation-ecb.md)
 with published Sim 0.16 / HIL 0.21 / Trace 0.21 and 117 simulation payload files.
 Instruments use lab 0.11 / HIL 0.12 / Trace 0.21 (102 files), and standalone Trace
 selects the same 34-file payload.

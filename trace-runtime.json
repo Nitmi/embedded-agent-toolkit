@@ -1,28 +1,28 @@
 {
   "files": [
     {
-      "path": "embedded_trace-0.21.0.dist-info/METADATA",
-      "sha256": "e9ebcf36157c0a3854bcdb39f29f87a84500659ab885e93f0690deb3c783a4dc",
-      "size": 10924
+      "path": "embedded_trace-0.22.0.dist-info/METADATA",
+      "sha256": "5ac06562edaa9dc85340e45bd10d55590a451112eb2bbfedc7fdaf2e9cc923f4",
+      "size": 11027
     },
     {
-      "path": "embedded_trace-0.21.0.dist-info/WHEEL",
+      "path": "embedded_trace-0.22.0.dist-info/WHEEL",
       "sha256": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848",
       "size": 87
     },
     {
-      "path": "embedded_trace-0.21.0.dist-info/entry_points.txt",
+      "path": "embedded_trace-0.22.0.dist-info/entry_points.txt",
       "sha256": "e180a3647b9cfcfff5b791785e23468834bc0ddc426fbdd7c84fc51797e71dcd",
       "size": 59
     },
     {
-      "path": "embedded_trace-0.21.0.dist-info/licenses/LICENSE",
+      "path": "embedded_trace-0.22.0.dist-info/licenses/LICENSE",
       "sha256": "cd24e7704a2b7505c01595eb602ad9be91edbb95650364fb428b2150c7044559",
       "size": 1062
     },
     {
       "path": "embedded_trace/__init__.py",
-      "sha256": "0d8a01c1ab5018f842f179ca9e49bc79bbb210815edf0f8e3a4661754adb564b",
+      "sha256": "1b02f6340f539c90e93c478c9840e7769c870eb4715868c081ec6063007221ec",
       "size": 66
     },
     {
@@ -44,6 +44,11 @@
       "path": "embedded_trace/clock.py",
       "sha256": "2def5a385cf22dd883ffc10ee7c45b2adabf10bc649f4ee630d32f57c7073871",
       "size": 1681
+    },
+    {
+      "path": "embedded_trace/clock_simulation.py",
+      "sha256": "1d7260c2257dc594e0b756ae6b50ad1cc8543c45fa3a38b8b9a78be5679d9761",
+      "size": 10399
     },
     {
       "path": "embedded_trace/common.py",
@@ -72,8 +77,8 @@
     },
     {
       "path": "embedded_trace/instrument.py",
-      "sha256": "2c8bc86568a2c97f71b633df056d3d73e28f792127d19b66f7eef022e6af8164",
-      "size": 15292
+      "sha256": "e36ce4c840e58fd53dccc0da4d2cf070ad5296b375c6748601d8550fcea929fb",
+      "size": 15314
     },
     {
       "path": "embedded_trace/load.py",
@@ -82,8 +87,8 @@
     },
     {
       "path": "embedded_trace/load_protocol.py",
-      "sha256": "4171f2244bcea888c1a0dc6737b14ef9ffa75b3279925288a2ddc58a491e9405",
-      "size": 24499
+      "sha256": "ce82fe6ba3b7a59b0bf16893a4f6468ab4a8ee53f8f92be0cd737ce67107d091",
+      "size": 24521
     },
     {
       "path": "embedded_trace/ppi.py",
@@ -92,13 +97,13 @@
     },
     {
       "path": "embedded_trace/query.py",
-      "sha256": "293674e088138cb01ee9e348ca5466b01b226b160e101f2e04d4a464aa0adbfb",
-      "size": 33327
+      "sha256": "8691652647007d859b4d2c5ed6349e814776ce8dae001db6f328124397b19ea4",
+      "size": 34283
     },
     {
       "path": "embedded_trace/report.py",
-      "sha256": "fb0fa82edd0f6f3cb8c29794ac8353540454708d0c64b381e095f66040dfdd24",
-      "size": 10056
+      "sha256": "f152987b1a203b92b2c524793a3a310f9bd639b4203f4ad86b82020bbae0d5b8",
+      "size": 10306
     },
     {
       "path": "embedded_trace/rtc.py",
@@ -112,13 +117,13 @@
     },
     {
       "path": "embedded_trace/schemas/instrument-report.schema.json",
-      "sha256": "2e16583ac369f1efb39378e18867101e678359e3a56aa27e8bf0059f92a165f4",
-      "size": 5589
+      "sha256": "967f0ed6c3f9ac65e80117ddc5ac16690439e59519a82d885bf6b628d944c571",
+      "size": 5599
     },
     {
       "path": "embedded_trace/schemas/load-report.schema.json",
-      "sha256": "f3926f1636b418b89fadc3070b91857d8fb6c641f842123d0e4acd13c5442a38",
-      "size": 9126
+      "sha256": "baf3922a8fa163fe290b3cbd686183b0dcaf845c89952455e0313b3b69515c2a",
+      "size": 9136
     },
     {
       "path": "embedded_trace/schemas/result.v1.schema.json",
@@ -127,8 +132,8 @@
     },
     {
       "path": "embedded_trace/schemas/thermal-report.schema.json",
-      "sha256": "055fccaa7ddaabffe323b6df1e72dc2a461495d104a328e8120a205316bc7f89",
-      "size": 8308
+      "sha256": "28e701eb1583b9fa5daef1692f3d1aee847cbe8aa26a7e4737fd7510e3fc9e1d",
+      "size": 8318
     },
     {
       "path": "embedded_trace/schemas/timeline.v1.schema.json",
@@ -137,13 +142,13 @@
     },
     {
       "path": "embedded_trace/schemas/waveform-report.schema.json",
-      "sha256": "6b86895df6f810f673da178322463086155f8408bf8ccbfd8e6d99d5b6da6358",
-      "size": 5215
+      "sha256": "9ee519e7e401c4123a2e67894284b1ae20a48498e27a0d6f4a26963e39646199",
+      "size": 5225
     },
     {
       "path": "embedded_trace/simulation.py",
-      "sha256": "ca709d9f92a5f6868c4e95431b8da38a0f38ee266f913cb8ab37f1bac0eeebaa",
-      "size": 73628
+      "sha256": "ad4afb37df63630812d204a041a83867043afa08f59d850ccff88a71be390c65",
+      "size": 75314
     },
     {
       "path": "embedded_trace/thermal.py",
@@ -152,8 +157,8 @@
     },
     {
       "path": "embedded_trace/thermal_protocol.py",
-      "sha256": "753b5f29a68b845861b8a5a2cdf90062aba699c8258630ff4522abfe8838de67",
-      "size": 26343
+      "sha256": "7714a5ccb23ebcad8d2e6e6e41b1f4cedca64bbb53abffeff2665cf77fab4332",
+      "size": 26365
     },
     {
       "path": "embedded_trace/timeline.py",
@@ -167,17 +172,17 @@
     },
     {
       "path": "embedded_trace/waveform.py",
-      "sha256": "bc908d84b72b4865a3a083a7e3ced807e08255de01e503ae9b5ccf5671030d07",
-      "size": 17235
+      "sha256": "6b4455efc9845179b29111daffa7c81c3f1b46027551b250c8e289cb5d6a2f53",
+      "size": 17257
     }
   ],
   "repository": "Nitmi/embedded-trace",
   "schema_version": "embedded-agent-toolkit.trace-runtime.v1",
-  "source_revision": "4a036a918059557600ce9dc1812949c44383d03f",
-  "version": "0.21.0",
+  "source_revision": "7ca52f1d3b62c220e61a77acc7f4e2674f392f42",
+  "version": "0.22.0",
   "wheel": {
-    "name": "embedded_trace-0.21.0-py3-none-any.whl",
-    "sha256": "ed502887efac12024e9985e298e247fc1fb1939d3ca1da4b502a9c6f25bfea39",
-    "url": "https://github.com/Nitmi/embedded-trace/releases/download/v0.21.0/embedded_trace-0.21.0-py3-none-any.whl"
+    "name": "embedded_trace-0.22.0-py3-none-any.whl",
+    "sha256": "fc193f6d9a858e2a24b4da9d87669d8b61b402892270219e097a1d80a4d84fd0",
+    "url": "https://github.com/Nitmi/embedded-trace/releases/download/v0.22.0/embedded_trace-0.22.0-py3-none-any.whl"
   }
 }
