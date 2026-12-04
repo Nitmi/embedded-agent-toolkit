@@ -102,9 +102,9 @@ CANDIDATE_SPECS = {
 }
 CANDIDATE_VERSIONS = {name: spec[2] for name, spec in CANDIDATE_SPECS.items()}
 PUBLISHED_VERSIONS = {
-    "sim-runner": "0.17.0",
-    "hil-runner": "0.22.0",
-    "embedded-trace": "0.22.0",
+    "sim-runner": "0.18.0",
+    "hil-runner": "0.23.0",
+    "embedded-trace": "0.23.0",
 }
 PUBLISHED_FILES = {
     "sim-runner": {
@@ -128,6 +128,8 @@ PUBLISHED_FILES = {
         "assets/nrf52840-ecb.repl",
         "clock.py",
         "assets/nrf52840-clock.repl",
+        "pdm.py",
+        "assets/nrf52840-pdm.repl",
     },
     "hil-runner": {
         "instrument.py",
@@ -153,6 +155,7 @@ PUBLISHED_FILES = {
         "uarte_dma.py",
         "ecb.py",
         "clock_simulation.py",
+        "pdm.py",
         "instrument.py",
         "waveform.py",
         "load.py",

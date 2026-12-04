@@ -94,6 +94,10 @@ For nRF52840 CLOCK start/stop and IRQ0 regressions, use the fixed
 [CLOCK workflow](../../docs/simulation-clock.md). Preserve the native failure
 and remaining `not_run` cases even when the fault effect is observed.
 
+For nRF52840 PDM buffer layout, channel order or END IRQ checks, use the
+[PDM workflow](../../docs/simulation-pdm.md). Keep the PCM identities, paused
+observations, guest sample and failure or unknown effect in filtered views.
+
 If the project supplies `.embedded/toolchain-lock.json`, validate it with the
 installed toolkit's `component_lock.py inspect`, pass it to doctor, and use only
 its hash-bound component paths. Do not let environment overrides mask that lock.

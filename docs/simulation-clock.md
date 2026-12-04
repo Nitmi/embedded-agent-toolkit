@@ -1,16 +1,16 @@
 # nRF52840 CLOCK simulation
 
-Toolkit 0.45.0 selects released Sim Runner 0.17.0, HIL Runner 0.22.0 and
-Embedded Trace 0.22.0. Use an isolated environment with the authenticated
+Toolkit 0.46.0 selects released Sim Runner 0.18.0, HIL Runner 0.23.0 and
+Embedded Trace 0.23.0. Use an isolated environment with the authenticated
 wheels and inspect it as described in the [simulation guide](simulation.md).
-The simulation pin covers 120 installed files.
+The simulation pin covers 123 installed files.
 
 Use Sim Runner's `nrf52840-clock-v1` profile with its repository's
 Rust fixture, its complete BUILD and READY markers, and a hash-bound Renode
 1.17.0 runtime. The native plan fixes the virtual budget at 40 ms. In the
 nominal scenario the guest services both HFCLK and LFCLK through IRQ0.
 The runner records five paused snapshots around startup, IRQ service and stop.
-See the [native profile](https://github.com/Nitmi/sim-runner/blob/v0.17.0/docs/nrf52840-clock.md)
+See the [native profile](https://github.com/Nitmi/sim-runner/blob/v0.18.0/docs/nrf52840-clock.md)
 for the build and commands.
 
 | Native fault option | LFCLK observation after IRQ service | Native verdict |

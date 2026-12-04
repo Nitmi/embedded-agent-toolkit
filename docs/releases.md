@@ -1,5 +1,11 @@
 # Versioned releases
 
+Local 0.46.0 adds [nRF52840 PDM buffer and END IRQ tests](simulation-pdm.md)
+through published Sim Runner 0.18.0, HIL Runner 0.23.0 and Trace 0.23.0.
+The simulation, instrument and standalone Trace pins bind 123, 104 and 36 files.
+Saved views preserve PCM identities, raw monitor and guest spans, failure,
+and unknown fault effects.
+
 Local 0.45.0 adds [nRF52840 CLOCK startup and IRQ tests](simulation-clock.md)
 with published Sim 0.17 / HIL 0.22 / Trace 0.22. The simulation, instrument
 and standalone Trace routes bind 120, 103 and 35 installed files respectively.

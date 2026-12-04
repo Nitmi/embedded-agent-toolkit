@@ -1,14 +1,15 @@
 # Embedded Agent Toolkit
 
-Local **0.45.0** adds [nRF52840 CLOCK startup and IRQ tests](docs/simulation-clock.md)
-through published Sim 0.17 / HIL 0.22 / Trace 0.22 (120 files).
+Local **0.46.0** adds [nRF52840 PDM buffer and END IRQ tests](docs/simulation-pdm.md)
+through published Sim 0.18 / HIL 0.23 / Trace 0.23 (123 files).
+[CLOCK startup and IRQ tests](docs/simulation-clock.md) remain available.
 [ECB known-answer and buffer-fault tests](docs/simulation-ecb.md) remain available.
 [UARTE1 EasyDMA RX](docs/simulation-uarte-dma.md) retains descriptor and guard evidence.
 [PPI routing](docs/simulation-ppi.md),
 [GPIOTE inputs](docs/simulation-gpiote.md), [EGU](docs/simulation-egu.md), [RTC](docs/simulation-rtc.md), [Watchdog](docs/simulation-watchdog.md), [SPI / LM74](docs/simulation-spi.md), [TMP103](docs/simulation-sensors.md),
 [GPIO faults](docs/simulation-faults.md) and [WASM](docs/simulation-wasm.md)
 keep their separate model limits. Standalone and instrument routes use the same
-Trace 0.22. Instruments select lab 0.11 / HIL 0.12 / Trace 0.22 (103 files). Historical
+Trace 0.23. Instruments select lab 0.11 / HIL 0.12 / Trace 0.23 (104 files). Historical
 candidate modes, native station selection and default doctor remain independent.
 
 [![CI](https://github.com/Nitmi/embedded-agent-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Nitmi/embedded-agent-toolkit/actions/workflows/ci.yml)

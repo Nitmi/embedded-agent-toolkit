@@ -1,7 +1,7 @@
 # Experimental ESP-EMU WASM workflow
 
-Toolkit 0.45.0's published default pin selects sim-runner 0.17.0, HIL Runner 0.22.0
-and Embedded Trace 0.22.0: 120 source/asset/schema/metadata/license files. Each
+Toolkit 0.46.0's published default pin selects sim-runner 0.18.0, HIL Runner 0.23.0
+and Embedded Trace 0.23.0: 123 source/asset/schema/metadata/license files. Each
 component is bound to its release tag/source commit, wheel URL/hash and payload
 inventory in `simulation-runtime.json`.
 
@@ -21,7 +21,7 @@ python scripts/simulation_runtime.py inspect '<absolute-simulation-venv>' --json
 ```
 
 Require `ok=true`, `candidate_mode=false`, `resolution_source=pinned_releases`,
-versions 0.17.0/0.22.0/0.22.0 and 120 verified files. Each distribution is
+versions 0.18.0/0.23.0/0.23.0 and 123 verified files. Each distribution is
 `published`. Existing `--component` supports individual checks. A missing,
 changed or unexpected selected payload fails without fallback.
 The preserved `simulation-candidates.json` records the earlier local builds;
@@ -65,7 +65,7 @@ $python = '<simulation-venv>\Scripts\python.exe'
 
 Continue with native inspect-plan/run/inspect-report in the
 [simulation guide](simulation.md). Native commands emit JSON without `--json`.
-HIL 0.22.0 uses the existing simulation spec with the pinned 0.17.0 wheel and
+HIL 0.23.0 uses the existing simulation spec with the pinned 0.18.0 wheel and
 native plans. It preflights all cases before any emulator starts, runs each
 once and stops on failure/indeterminate state. Earlier supported profiles may
 share a suite. No hardware fallback, lease, per-run approval or recovery is added.

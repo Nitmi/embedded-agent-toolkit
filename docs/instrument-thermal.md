@@ -2,7 +2,7 @@
 
 Use this file-only workflow for saved native PureThermal/Lepton captures. First
 inspect the explicitly selected environment as in [instrument setup](instruments.md).
-Toolkit 0.45.0 pins published lab0.11/HIL0.12/Trace0.22.0 and 103 payloads. Historical
+Toolkit 0.46.0 pins published lab0.11/HIL0.12/Trace0.23.0 and 104 payloads. Historical
 candidate mode lacks this domain; it cannot repair a mismatched published setup.
 Use the inspected trusted interpreter with `-I -B`. Hashes select bytes without
 per-command confirmations. No camera, SDK, board doctor or discovery is needed.

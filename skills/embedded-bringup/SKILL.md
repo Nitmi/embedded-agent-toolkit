@@ -58,6 +58,9 @@ and public test vectors. See [ECB simulation](../../docs/simulation-ecb.md).
 For nRF52840 HFCLK/LFCLK startup and IRQ0 in Renode, use the
 [CLOCK simulation guide](../../docs/simulation-clock.md).
 
+For modeled nRF52840 PDM DMA buffer and END IRQ checks, use the
+[PDM simulation guide](../../docs/simulation-pdm.md).
+
 ## Establish identities
 
 1. Run `python scripts/toolkit_doctor.py --json`. This is host-only and does not

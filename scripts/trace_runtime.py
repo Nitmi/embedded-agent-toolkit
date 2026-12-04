@@ -57,7 +57,8 @@ PRE_PPI_PACKAGE_FILES = PRE_GPIOTE_PACKAGE_FILES | {"embedded_trace/gpiote.py"}
 PRE_UARTE_PACKAGE_FILES = PRE_PPI_PACKAGE_FILES | {"embedded_trace/ppi.py"}
 PRE_ECB_PACKAGE_FILES = PRE_UARTE_PACKAGE_FILES | {"embedded_trace/uarte_dma.py"}
 PRE_CLOCK_PACKAGE_FILES = PRE_ECB_PACKAGE_FILES | {"embedded_trace/ecb.py"}
-PACKAGE_FILES = PRE_CLOCK_PACKAGE_FILES | {"embedded_trace/clock_simulation.py"}
+PRE_PDM_PACKAGE_FILES = PRE_CLOCK_PACKAGE_FILES | {"embedded_trace/clock_simulation.py"}
+PACKAGE_FILES = PRE_PDM_PACKAGE_FILES | {"embedded_trace/pdm.py"}
 
 
 def require(condition: bool, message: str) -> None:
@@ -132,6 +133,7 @@ def parse_pin(data: bytes) -> dict:
             "0.20.0",
             "0.21.0",
             "0.22.0",
+            "0.23.0",
         ),
         "Unsupported pinned Trace version",
     )
@@ -156,6 +158,8 @@ def parse_pin(data: bytes) -> dict:
         LEGACY_PACKAGE_FILES
         if version == "0.1.0"
         else PACKAGE_FILES
+        if version == "0.23.0"
+        else PRE_PDM_PACKAGE_FILES
         if version == "0.22.0"
         else PRE_CLOCK_PACKAGE_FILES
         if version == "0.21.0"

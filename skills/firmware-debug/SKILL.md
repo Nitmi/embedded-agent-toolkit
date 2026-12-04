@@ -76,6 +76,9 @@ raw PRE/POST snapshots and both SRAM contexts. See
 For nRF52840 CLOCK startup or IRQ0 failures in Renode, interpret the recorded
 ISR samples and paused registers using the [CLOCK guide](../../docs/simulation-clock.md).
 
+For nRF52840 PDM failures in Renode, compare the saved PCM, monitor snapshots
+and guest END IRQ sample using the [PDM guide](../../docs/simulation-pdm.md).
+
 If the project supplies `.embedded/toolchain-lock.json`, validate it with the
 installed toolkit's `component_lock.py inspect`, pass it to doctor, and use only
 its hash-bound component paths. Do not let environment overrides mask that lock.
